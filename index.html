@@ -32,12 +32,12 @@
   .icon{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,#ede9fe,#dbeafe);color:#6d28d9}
   .icon svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
   .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
-  .hero-img{width:100%;max-height:520px;object-fit:cover;object-position:top;border-radius:28px;border:1px solid #ffffff33;box-shadow:0 24px 60px #00000055}
+  .hero-img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 88%;border-radius:28px;border:1px solid #ffffff33;box-shadow:0 24px 60px #00000055;display:block}
   .banner{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:center;background:linear-gradient(120deg,#ede9fe,#dbeafe);border:1px solid var(--line);border-radius:28px;padding:26px;margin-bottom:8px}
-  .banner img{width:100%;max-height:380px;object-fit:cover;object-position:top;border-radius:22px}
+  .banner img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 92%;border-radius:22px;display:block}
   .banner h2{margin-bottom:10px}.banner p{color:var(--muted);line-height:1.6;margin:0}
-  .foot-avatar{width:84px;height:84px;object-fit:cover;object-position:top;border-radius:50%;border:3px solid #ffffff55;margin-bottom:12px}
-  @media(max-width:760px){.hero-grid,.banner{grid-template-columns:1fr}.hero-img{max-height:420px}}
+  .foot-avatar{width:84px;height:84px;object-fit:cover;object-position:50% 42%;border-radius:50%;border:3px solid #ffffff55;margin-bottom:12px}
+  @media(max-width:760px){.hero-grid,.banner{grid-template-columns:1fr;gap:24px}.hero-img{max-width:340px;margin:0 auto}.banner img{max-width:320px;margin:0 auto}.banner{text-align:center}.stats{grid-template-columns:repeat(2,1fr)}}
   .card h3{margin:0;font-size:20px;line-height:1.25}
   .card p{color:var(--muted);line-height:1.5;margin:0;flex:1}
   .price{font-size:24px;font-weight:900}
