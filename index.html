@@ -3,288 +3,202 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Produtos, Livros e Ofertas — Links Oficiais</title>
-<meta name="description" content="Produtos digitais, livros e ofertas selecionadas em um só lugar.">
+<title>Dividendos do Zero — começando com R$ 50 | Livro físico</title>
+<meta name="description" content="Livro físico para iniciantes: aprenda o que são dividendos, como escolher pagadores mensais e como começar com pouco, sem promessa de dinheiro fácil.">
 <style>
-:root{--ink:#0b2a5b;--muted:#47628c;--sky:#38bdf8;--cyan:#22d3ee;--royal:#2563eb;--violet:#6d5df6;--line:#ffffffcc}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:linear-gradient(180deg,#eaf6ff,#dbeeff 35%,#eef9ff 70%,#e2f0ff);background-image:radial-gradient(700px 420px at 90% -5%,#7dd3fc88,transparent 60%),radial-gradient(650px 420px at -15% 22%,#a5b4fc77,transparent 60%),radial-gradient(600px 420px at 115% 65%,#67e8f977,transparent 60%),linear-gradient(180deg,#f2faff,#dbeeff 40%,#eef9ff 75%,#e6f3ff);background-attachment:fixed}
-a{text-decoration:none;-webkit-tap-highlight-color:transparent}
-.wrap{max-width:480px;margin:0 auto;padding:0 14px}
-.glass{background:linear-gradient(160deg,#ffffffb8,#ffffff6e);border:1px solid var(--line);border-radius:34px;box-shadow:0 24px 50px #2563eb26,inset 0 1px 0 #fff;backdrop-filter:blur(14px)}
-/* CAPA */
-.cover{padding:22px 0 8px}
-.cover-panel{padding:30px 24px 26px;text-align:left;position:relative;overflow:hidden}
-.pill{display:inline-block;background:#ffffffc9;border:1px solid #bfe3ff;color:#0369a1;border-radius:999px;padding:8px 15px;font-size:12.5px;font-weight:900;letter-spacing:.07em;text-transform:uppercase;box-shadow:0 8px 20px #38bdf833}
-h1{font-size:clamp(42px,12vw,58px);line-height:.98;margin:18px 0 14px;letter-spacing:-.02em;font-weight:950;color:var(--ink)}
-h1 .grad{background:linear-gradient(92deg,#2563eb,#0891b2 55%,#6d5df6);-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{color:var(--muted);font-size:17px;line-height:1.55;margin:0 0 22px}
-.btn{display:flex;align-items:center;justify-content:center;border-radius:18px;padding:17px 26px;font-weight:950;font-size:18px;color:#fff;background:linear-gradient(92deg,var(--violet),var(--royal) 55%,var(--cyan));box-shadow:0 16px 34px #2563eb55,inset 0 1px 0 #ffffff88;transition:transform .15s,filter .15s}
-.btn:hover{filter:brightness(1.08);transform:translateY(-2px)}.btn:active{transform:scale(.97)}
-.hero-panel{margin-top:22px;padding:14px}
-.hero-img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 88%;border-radius:26px;display:block;box-shadow:0 20px 44px #0b2a5b33}
-/* CREDIBILIDADE */
-.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:16px 0 6px}
-.stat{padding:20px 16px;border-radius:26px;text-align:left}
-.stat b{display:block;font-size:30px;line-height:1.05;font-weight:950;background:linear-gradient(92deg,#2563eb,#0891b2);-webkit-background-clip:text;background-clip:text;color:transparent}
-.stat span{color:var(--muted);font-size:14px;line-height:1.4;display:block;margin-top:5px}
-/* NAV */
-.catnav{position:sticky;top:10px;z-index:50;margin:14px 0 4px}
-.catnav .bar{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:9px;border-radius:999px;background:#ffffffb8;border:1px solid var(--line);box-shadow:0 16px 36px #2563eb2e;backdrop-filter:blur(14px)}
-.catnav .bar::-webkit-scrollbar{display:none}
-.catnav a{flex:0 0 auto;color:#075985;font-weight:900;font-size:14.5px;padding:10px 16px;border-radius:999px;background:#e0f2fecc;border:1px solid #bae6fd}
-.catnav a:first-child{background:linear-gradient(92deg,var(--violet),var(--royal) 55%,var(--cyan));color:#fff;border-color:transparent;box-shadow:0 10px 24px #2563eb55}
-.catnav a:active{transform:scale(.96)}
-/* PAGINAS / SECOES */
-.page{margin:22px 0;padding:28px 20px 24px;background:linear-gradient(165deg,#ffffffc4,#ffffff73);border:1px solid var(--line);border-radius:36px;box-shadow:0 26px 54px #2563eb24,inset 0 1px 0 #fff;backdrop-filter:blur(14px)}
-.kicker{color:#0284c7;font-weight:950;letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin:0 0 10px}
-h2{font-size:clamp(29px,8vw,36px);line-height:1.05;margin:0 0 10px;letter-spacing:-.015em;font-weight:950}
-.sub{color:var(--muted);font-size:15.5px;line-height:1.55;margin:0 0 20px}
-.grid{display:grid;grid-template-columns:1fr;gap:20px}
-/* CARDS CASE-STUDY */
-.card{background:linear-gradient(180deg,#ffffffde,#ffffffa8);border:1px solid #ffffff;border-radius:30px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 20px 44px #2563eb2b,inset 0 1px 0 #fff;transition:transform .18s,box-shadow .18s}
-.card:hover{transform:translateY(-4px);box-shadow:0 28px 54px #2563eb38}
-.img-wrap{position:relative}
-.card-img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center;display:block}
-.hero-card .card-img{aspect-ratio:16/11}
-.hero-card{border:2px solid #7dd3fc;box-shadow:0 26px 56px #2563eb3d}
-.num{position:absolute;top:14px;left:14px;background:#ffffffd9;border:1px solid #ffffff;color:#075985;border-radius:14px;padding:7px 12px;font-size:17px;font-weight:950;letter-spacing:.04em;box-shadow:0 10px 24px #0b2a5b33;backdrop-filter:blur(8px)}
-.badge{position:absolute;top:14px;right:14px;background:linear-gradient(92deg,#f59e0b,#f97316);color:#fff;border-radius:999px;padding:8px 14px;font-size:12px;font-weight:950;text-transform:uppercase;letter-spacing:.05em;box-shadow:0 10px 24px #f9731666}
-.card-body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
-.card h3{margin:0;font-size:21px;line-height:1.22;font-weight:950}
-.hero-card h3{font-size:26px}
-.card p{color:var(--muted);line-height:1.55;margin:0;flex:1;font-size:15.5px}
-.tags{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.tag-cat{background:#e0f2fe;border:1px solid #bae6fd;color:#0369a1;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:850}
-.tag-price{background:linear-gradient(92deg,var(--violet),var(--royal) 55%,var(--cyan));color:#fff;border-radius:999px;padding:8px 15px;font-size:17px;font-weight:950;box-shadow:0 10px 24px #2563eb4d}
-.buy{display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;border-radius:16px;padding:16px;font-weight:950;font-size:17px;background:linear-gradient(92deg,var(--violet),var(--royal) 55%,var(--cyan));box-shadow:0 14px 30px #2563eb4d,inset 0 1px 0 #ffffff88;transition:transform .15s,filter .15s;margin-top:4px}
-.hero-card .buy{font-size:19px;padding:18px}
-.buy:hover{filter:brightness(1.09);transform:translateY(-2px)}.buy:active{transform:scale(.97)}
-/* BANNER */
-.banner{text-align:center}
-.banner img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 92%;border-radius:26px;display:block;box-shadow:0 20px 44px #0b2a5b2e;margin-bottom:20px}
-.banner p:not(.kicker){color:var(--muted);font-size:16.5px;line-height:1.6;margin:0}
-/* FECHAMENTO */
-.closing{margin:22px 0 34px;padding:34px 24px;text-align:center}
-.foot-avatar{width:96px;height:96px;object-fit:cover;object-position:50% 42%;border-radius:50%;border:3px solid #fff;box-shadow:0 16px 36px #2563eb44;margin-bottom:16px}
-.closing h2{font-size:clamp(26px,7.5vw,34px);text-transform:uppercase;line-height:1.12}
-.closing p{color:var(--muted);line-height:1.6;margin:0 0 22px;font-size:15.5px}
-.closing .trust{font-size:14px;font-weight:800;color:#0369a1;margin:18px 0 0}
-/* V6: PRODUTOS EM 3 COLUNAS */
-.wrap{max-width:1080px;padding:0 18px}
-.cover-panel{padding:38px 40px 32px}
-.cover .btn{max-width:420px}
-.hero-panel{max-width:560px;margin:24px auto 0}
-.stats{grid-template-columns:repeat(4,1fr)}
-.page{padding:32px 28px 28px}
-.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.card{border-radius:24px}
-.card-img,.hero-card .card-img{aspect-ratio:4/3}
-.card-body{padding:16px;gap:9px}
-.card h3,.hero-card h3{font-size:18px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.card p{font-size:14px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.num{top:10px;left:10px;padding:5px 10px;font-size:14px;border-radius:11px}
-.badge{top:10px;right:10px;padding:6px 11px;font-size:10.5px}
-.tag-cat{padding:6px 11px;font-size:12px}
-.tag-price{padding:7px 13px;font-size:15px}
-.buy,.hero-card .buy{padding:13px 10px;font-size:16px;min-height:46px;border-radius:14px}
-.banner img{max-width:520px;margin:0 auto 20px}
-.banner p:not(.kicker){max-width:720px;margin:0 auto}
-.closing .btn{max-width:420px;margin:0 auto}
-@media(max-width:640px){
-.wrap{padding:0 8px}
-.cover{padding-top:14px}
-.cover-panel{padding:24px 18px 20px;border-radius:28px}
-h1{font-size:clamp(36px,11vw,48px)}
-.lead{font-size:15.5px}
-.btn{padding:15px 20px;font-size:16.5px}
-.hero-panel{padding:10px;margin-top:18px}
-.hero-img{border-radius:20px}
-.stats{grid-template-columns:repeat(2,1fr);gap:9px}
-.stat{padding:15px 13px;border-radius:20px}
-.stat b{font-size:24px}.stat span{font-size:12.5px}
-.catnav{top:6px}
-.catnav .bar{padding:7px;gap:6px}
-.catnav a{padding:8px 12px;font-size:13px}
-.page{margin:16px 0;padding:20px 10px 16px;border-radius:28px}
-.kicker{font-size:11.5px;margin-bottom:7px}
-h2{font-size:25px}
-.sub{font-size:13.5px;margin-bottom:14px}
-.grid{gap:8px}
-.card{border-radius:16px}
-.card-body{padding:9px 8px 10px;gap:7px}
-.card h3,.hero-card h3{font-size:12.5px;line-height:1.28;min-height:32px}
-.card p{display:none}
-.num{top:6px;left:6px;padding:3px 7px;font-size:11px;border-radius:8px}
-.badge{top:6px;right:6px;padding:4px 6px;font-size:8px;letter-spacing:.02em;max-width:62%;text-align:center;line-height:1.15}
-.tags{gap:0}
-.tag-cat{display:none}
-.tag-price{padding:5px 7px;font-size:11px;line-height:1.25;text-align:center;overflow-wrap:anywhere}
-.buy,.hero-card .buy{padding:8px 4px;font-size:12.5px;min-height:38px;border-radius:10px;margin-top:auto}
-.banner img{border-radius:20px;margin-bottom:16px}
-.banner p:not(.kicker){font-size:14.5px}
-.closing{padding:28px 18px;margin-bottom:24px}
-.closing h2{font-size:24px}
-}
-/* AJUSTE MOBILE: escala menor, sem zoom gigante */
-@media(max-width:640px){
-.wrap{padding:0 10px}
-.cover{padding-top:10px}
-.cover-panel{padding:18px 16px 16px;border-radius:24px}
-.pill{font-size:10.5px;padding:6px 11px}
-h1{font-size:31px;line-height:1.05;margin:12px 0 9px}
-.lead{font-size:14px;line-height:1.45;margin-bottom:14px}
-.btn{padding:12px 16px;font-size:15px;border-radius:14px}
-.hero-panel{padding:8px;margin-top:12px;border-radius:24px}
-.hero-img{aspect-ratio:16/10;max-height:240px;border-radius:18px}
-.stats{gap:8px;margin-top:10px}
-.stat{padding:11px 12px;border-radius:18px}
-.stat b{font-size:19px}.stat span{font-size:11.5px;margin-top:2px}
-.catnav{margin-top:10px}
-.catnav a{padding:7px 11px;font-size:12.5px}
-.page{margin:12px 0;padding:16px 9px 13px;border-radius:24px}
-.kicker{font-size:10.5px;margin-bottom:5px}
-h2{font-size:21px}
-.sub{font-size:12.5px;margin-bottom:11px}
-.banner img{aspect-ratio:16/10;max-height:240px;margin-bottom:12px}
-.banner p:not(.kicker){font-size:13.5px}
-.closing{padding:20px 16px;margin-bottom:18px;border-radius:24px}
-.foot-avatar{width:64px;height:64px;margin-bottom:10px}
-.closing h2{font-size:20px}
-.closing p{font-size:13.5px;margin-bottom:14px}
-}
+:root{--cream:#faf6ec;--paper:#fffdf7;--green:#14342a;--green2:#1d4a3a;--gold:#b08a4f;--gold2:#c9a86a;--ink:#24352e;--muted:#5f6f66;--line:#e3d5b8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;padding-bottom:86px}
+a{text-decoration:none}
+.wrap{max-width:480px;margin:0 auto;padding:0 20px}
+.top{padding:22px 0 6px;text-align:center}
+.brand{letter-spacing:.34em;text-transform:uppercase;font-size:13px;color:var(--green);font-weight:700}
+.rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:14px auto 0;max-width:300px}
+.seal{display:inline-block;border:1px solid var(--gold);color:#8a6a38;border-radius:999px;padding:6px 14px;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;background:#fffaf0}
+h1{font-size:42px;line-height:1.05;text-transform:uppercase;letter-spacing:.02em;color:var(--green);margin:16px 0 4px;font-weight:700;text-align:center}
+.subtitle{font-style:italic;font-size:21px;color:#8a6a38;text-align:center;margin:0 0 14px}
+.lead{text-align:center;color:var(--muted);font-size:16px;line-height:1.6;margin:0 auto 22px;max-width:400px}
+.hero{text-align:center;padding-top:18px}
+.hero-duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:end;margin:6px 0 20px}
+.hero-duo figure{margin:0}
+.hero-duo img{width:100%;display:block;border-radius:14px;border:1px solid var(--gold2);box-shadow:0 16px 34px #14342a26}
+.hero-boneco{aspect-ratio:3/4;object-fit:cover;object-position:50% 88%}
+.hero-capa{aspect-ratio:2/3;object-fit:cover;object-position:center}
+.price{font-size:34px;color:var(--green);font-weight:700;text-align:center;margin:4px 0 2px}
+.price small{display:block;font-size:13.5px;color:var(--muted);font-weight:400;font-style:italic;margin-top:3px}
+.btn{display:block;text-align:center;background:var(--green);color:#f7ecd2;border:1px solid var(--gold);border-radius:999px;padding:16px 24px;font-size:17px;letter-spacing:.06em;text-transform:uppercase;box-shadow:0 14px 28px #14342a33;margin:16px 0 8px}
+.btn:active{transform:scale(.98)}
+.micro{text-align:center;color:var(--muted);font-size:13px;font-style:italic;margin:0 0 8px}
+section{padding:30px 0 4px}
+.kicker{text-align:center;letter-spacing:.28em;text-transform:uppercase;font-size:11.5px;color:#8a6a38;margin:0 0 8px}
+h2{font-size:27px;text-transform:uppercase;letter-spacing:.03em;color:var(--green);text-align:center;margin:0 0 8px;line-height:1.15}
+.sub{text-align:center;font-style:italic;color:var(--muted);margin:0 auto 20px;max-width:390px;line-height:1.55;font-size:15px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 10px 26px #14342a14;margin-bottom:14px}
+.tip{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:center;background:var(--green);color:#f3ead3;border-color:var(--gold)}
+.tip img{width:96px;height:120px;object-fit:cover;object-position:50% 88%;border-radius:12px;border:1px solid var(--gold2);display:block}
+.tip h3{margin:0 0 6px;font-size:18px;text-transform:uppercase;letter-spacing:.05em;color:#e8cf9a}
+.tip p{margin:0;line-height:1.55;font-size:14.5px}
+.num{font-size:30px;color:var(--gold);font-weight:700;line-height:1;margin-bottom:8px}
+.card h3{margin:0 0 7px;font-size:19px;color:var(--green)}
+.card p{margin:0;color:var(--muted);line-height:1.6;font-size:15px}
+.step{display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:start}
+.step .num{font-size:36px;text-align:center;border:1px solid var(--gold2);border-radius:50%;width:52px;height:52px;line-height:50px;background:#fffaf0}
+.duo{display:grid;grid-template-columns:1fr;gap:14px}
+.duo h3{text-transform:uppercase;letter-spacing:.06em;font-size:16px}
+.duo ul{margin:0;padding-left:18px;color:var(--muted);line-height:1.65;font-size:15px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.gallery figure{margin:0}
+.gallery img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center;display:block;border-radius:12px;border:1px solid var(--gold2);box-shadow:0 10px 22px #14342a1f}
+.gallery figcaption{text-align:center;font-style:italic;color:var(--muted);font-size:12.5px;margin-top:7px;line-height:1.35}
+.author{display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:center}
+.author img{width:110px;height:138px;object-fit:cover;object-position:50% 88%;border-radius:14px;border:1px solid var(--gold2);display:block}
+.offer{text-align:center;background:var(--paper);border:1px solid var(--gold);border-radius:20px;padding:26px 20px;box-shadow:0 18px 38px #14342a1f}
+.offer img{width:190px;max-width:70%;aspect-ratio:2/3;object-fit:cover;border-radius:12px;border:1px solid var(--gold2);box-shadow:0 16px 32px #14342a2b;display:block;margin:0 auto 16px}
+.offer h3{font-size:24px;text-transform:uppercase;color:var(--green);margin:0 0 2px}
+.offer .it{font-style:italic;color:#8a6a38;margin:0 0 8px}
+.faq h3{font-size:16.5px}
+footer{text-align:center;padding:34px 0 10px;color:var(--muted);font-size:13.5px;line-height:1.7}
+footer .brand{font-size:12px}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fffdf7f2;border-top:1px solid var(--gold2);backdrop-filter:blur(8px)}
+.sticky .in{max-width:480px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px}
+.sticky .p{font-size:20px;font-weight:700;color:var(--green);white-space:nowrap}
+.sticky .p small{display:block;font-size:11px;color:var(--muted);font-weight:400;font-style:italic}
+.sticky a{flex:1;text-align:center;background:var(--green);color:#f7ecd2;border:1px solid var(--gold);border-radius:999px;padding:13px 10px;font-size:15px;letter-spacing:.06em;text-transform:uppercase}
 </style>
 </head>
 <body>
 <div class="wrap">
 
-<header class="cover">
-  <div class="glass cover-panel">
-    <span class="pill">Links oficiais de venda</span>
-    <h1>Produtos, livros e <span class="grad">ofertas</span></h1>
-    <p class="lead">Guias práticos, livros para colorir, investimento do zero e achadinhos selecionados. Escolha, clique e finalize no checkout seguro.</p>
-    <a class="btn" href="#destaques">Ver destaques</a>
-    <div class="glass hero-panel"><img class="hero-img" src="img/boneco-hero.webp" alt="Boneco 3D apontando e fazendo sinal de positivo"></div>
-  </div>
-  <div class="stats">
-    <div class="glass stat"><b>14</b><span>produtos e livros</span></div>
-    <div class="glass stat"><b>7 dias</b><span>de garantia nos digitais</span></div>
-    <div class="glass stat"><b>Imediata</b><span>entrega nos digitais</span></div>
-    <div class="glass stat"><b>Pix</b><span>e cartão no checkout</span></div>
-  </div>
+<header class="top">
+  <div class="brand">Mateus Vocal</div>
+  <div class="rule"></div>
 </header>
 
-<nav class="catnav" aria-label="Categorias"><div class="bar">
-  <a href="#destaques">Destaques</a><a href="#produtos">Digitais</a><a href="#livros">Livros</a><a href="#ofertas">Ofertas</a>
-</div></nav>
+<div class="hero">
+  <span class="seal">Livro físico para iniciantes</span>
+  <h1>Dividendos<br>do Zero</h1>
+  <p class="subtitle">começando com R$ 50</p>
+  <p class="lead">Um guia direto para entender dividendos e dar o primeiro passo com pouco dinheiro — sem promessa de dinheiro fácil, sem atalho milagroso.</p>
+  <div class="hero-duo">
+    <figure><img class="hero-boneco" src="img/boneco-hero.webp" alt="Boneco 3D do Mateus apresentando o livro"></figure>
+    <figure><img class="hero-capa" src="img/livro-dividendos/capa-livro.webp" alt="Capa do livro Dividendos do Zero"></figure>
+  </div>
+  <div class="price">R$ 64,89<small>livro impresso · Clube de Autores</small></div>
+  <a class="btn" href="https://clubedeautores.com.br/livro/dividendos-do-zero-comecando-com-r" target="_blank" rel="noopener">Quero meu exemplar</a>
+  <p class="micro">Pix e cartão no checkout do Clube de Autores</p>
+</div>
 
-<section id="destaques" class="page"><p class="kicker">+ Destaques</p><h2>Comece por aqui</h2><p class="sub">Os dois produtos em foco agora: um para a cozinha do dia a dia, outro para começar a investir com pouco.</p><div class="grid">
-<article class="card hero-card">
-<div class="img-wrap"><img class="card-img" src="img/produtos/receitas-caseiras.webp" alt="Receitas Caseiras para a Saúde" loading="lazy"><span class="num">01</span><span class="badge">Mais procurado</span></div>
-<div class="card-body"><h3>Receitas Caseiras para a Saúde</h3><p>50 receitas ilustradas, 1 por página: sopas, sucos, chás, pratos leves e sobremesas, com lista de compras e cardápio de 7 dias.</p>
-<div class="tags"><span class="tag-cat">Destaque</span><span class="tag-price">R$ 19,90 · PDF · entrega imediata</span></div>
-<a class="buy" href="https://pay.cakto.com.br/eygyyf5_1535400" target="_blank" rel="noopener">Comprar</a></div>
-</article>
-<article class="card hero-card">
-<div class="img-wrap"><img class="card-img" src="img/produtos/dividendos-do-zero.webp" alt="Dividendos do Zero — começando com R$ 50" loading="lazy"><span class="num">02</span><span class="badge">Livro físico</span></div>
-<div class="card-body"><h3>Dividendos do Zero — começando com R$ 50</h3><p>A jornada completa para sair do zero e montar sua primeira renda com dividendos, com gráficos e exemplos reais.</p>
-<div class="tags"><span class="tag-cat">Destaque</span><span class="tag-price">R$ 64,89 · livro impresso</span></div>
-<a class="buy" href="https://clubedeautores.com.br/livro/dividendos-do-zero-comecando-com-r" target="_blank" rel="noopener">Comprar</a></div>
-</article>
-</div></section>
-<section id="produtos" class="page"><p class="kicker">+ Produtos digitais</p><h2>Guias e packs práticos</h2><p class="sub">Material direto ao ponto, com entrega automática após a compra e 7 dias de garantia.</p><div class="grid">
-<article class="card">
-<div class="img-wrap"><img class="card-img" src="img/produtos/pack-sem-aparecer-ia.webp" alt="Pack Sem Aparecer com IA" loading="lazy"><span class="num">03</span></div>
-<div class="card-body"><h3>Pack Sem Aparecer com IA</h3><p>Sistema completo para criar vídeos sem aparecer: roteiros, calendário de 30 dias e figurinhas prontas.</p>
-<div class="tags"><span class="tag-cat">Produto digital</span><span class="tag-price">R$ 27,90</span></div>
-<a class="buy" href="https://pay.cakto.com.br/dpxa7i6_1518684" target="_blank" rel="noopener">Comprar</a></div>
-</article>
-<article class="card">
-<div class="img-wrap"><img class="card-img" src="img/produtos/100-comandos-ia.webp" alt="100 Comandos de IA para o Instagram da Sua Empresa" loading="lazy"><span class="num">04</span></div>
-<div class="card-body"><h3>100 Comandos de IA para o Instagram da Sua Empresa</h3><p>Comandos prontos para criar conteúdo, legendas e ideias de post para o seu negócio.</p>
-<div class="tags"><span class="tag-cat">Produto digital</span><span class="tag-price">R$ 27,90</span></div>
-<a class="buy" href="https://pay.cakto.com.br/xaufmm3_1520581" target="_blank" rel="noopener">Comprar</a></div>
-</article>
-<article class="card">
-<div class="img-wrap"><img class="card-img" src="img/produtos/guia-cantor-independente.webp" alt="Guia do Cantor Independente" loading="lazy"><span class="num">05</span></div>
-<div class="card-body"><h3>Guia do Cantor Independente</h3><p>Repertório, falas de palco, precificação, media kit e abordagem para fechar shows.</p>
-<div class="tags"><span class="tag-cat">Produto digital</span><span class="tag-price">R$ 37,90</span></div>
-<a class="buy" href="https://pay.cakto.com.br/ybe8pbc_1520054" target="_blank" rel="noopener">Comprar</a></div>
-</article>
-<article class="card">
-<div class="img-wrap"><img class="card-img" src="img/produtos/mapa-de-ofertas.webp" alt="Mapa de Ofertas" loading="lazy"><span class="num">06</span></div>
-<div class="card-body"><h3>Mapa de Ofertas</h3><p>O caminho para encontrar produtos de afiliado com comissão alta e divulgar do jeito certo.</p>
-<div class="tags"><span class="tag-cat">Produto digital</span><span class="tag-price">R$ 27,90</span></div>
-<a class="buy" href="https://pay.cakto.com.br/fkrh9cv_1518293" target="_blank" rel="noopener">Comprar</a></div>
-</article>
-<article class="card">
-<div class="img-wrap"><img class="card-img" src="img/produtos/threads-de-ofertas.webp" alt="Threads de Ofertas — 90 Textos Prontos" loading="lazy"><span class="num">07</span></div>
-<div class="card-body"><h3>Threads de Ofertas — 90 Textos Prontos</h3><p>90 textos de divulgação prontos para afiliado adaptar e postar, em 6 categorias.</p>
-<div class="tags"><span class="tag-cat">Produto digital</span><span class="tag-price">R$ 27,90</span></div>
-<a class="buy" href="https://pay.cakto.com.br/w8hbi98_1520295" target="_blank" rel="noopener">Comprar</a></div>
-</article>
-<article class="card">
-<div class="img-wrap"><img class="card-img" src="img/produtos/pack-figurinhas-vaquejada-forro.webp" alt="Pack Figurinhas Vaquejada & Forró" loading="lazy"><span class="num">08</span></div>
-<div class="card-body"><h3>Pack Figurinhas Vaquejada &amp; Forró</h3><p>40 figurinhas para WhatsApp + guia de ofertas para divulgar sem travar.</p>
-<div class="tags"><span class="tag-cat">Produto digital</span><span class="tag-price">R$ 14,90</span></div>
-<a class="buy" href="https://pay.cakto.com.br/e98dx2d_1519190" target="_blank" rel="noopener">Comprar</a></div>
-</article>
-</div></section>
-<section id="livros" class="page"><p class="kicker">+ Livros</p><h2>Para colorir e presentear</h2><p class="sub">Livros impressos sob demanda, enviados para todo o Brasil pelo Clube de Autores.</p><div class="grid">
-<article class="card">
-<div class="img-wrap"><img class="card-img" src="img/produtos/pets-fofinhos-colorir.webp" alt="Pets Fofinhos para Colorir" loading="lazy"><span class="num">09</span></div>
-<div class="card-body"><h3>Pets Fofinhos para Colorir</h3><p>40 desenhos de pets + atividades, para crianças de 4 a 8 anos. 96 páginas.</p>
-<div class="tags"><span class="tag-cat">Livro impresso</span><span class="tag-price">R$ 45,82</span></div>
-<a class="buy" href="https://clubedeautores.com.br/livro/pets-fofinhos-para-colorir" target="_blank" rel="noopener">Comprar</a></div>
-</article>
-<article class="card">
-<div class="img-wrap"><img class="card-img" src="img/produtos/dinossauros-fofinhos-colorir.webp" alt="Dinossauros Fofinhos para Colorir" loading="lazy"><span class="num">10</span></div>
-<div class="card-body"><h3>Dinossauros Fofinhos para Colorir</h3><p>Desenhos grandes com moldura para colorir + historinhas nos versos. Formato A4.</p>
-<div class="tags"><span class="tag-cat">Livro impresso</span><span class="tag-price">R$ 49,90</span></div>
-<a class="buy" href="https://clubedeautores.com.br/livro/dinossauros-fofinhos-para-colorir" target="_blank" rel="noopener">Comprar</a></div>
-</article>
-<article class="card">
-<div class="img-wrap"><img class="card-img" src="img/produtos/fundo-do-mar-colorir.webp" alt="Fundo do Mar para Colorir" loading="lazy"><span class="num">11</span></div>
-<div class="card-body"><h3>Fundo do Mar para Colorir</h3><p>Aventura no fundo do mar com desenhos grandes e historinha conectada. Formato A4.</p>
-<div class="tags"><span class="tag-cat">Livro impresso</span><span class="tag-price">R$ 49,90</span></div>
-<a class="buy" href="https://clubedeautores.com.br/livro/fundo-do-mar-para-colorir-5" target="_blank" rel="noopener">Comprar</a></div>
-</article>
-<article class="card">
-<div class="img-wrap"><img class="card-img" src="img/produtos/animais-da-fazenda-colorir.webp" alt="Animais da Fazenda para Colorir" loading="lazy"><span class="num">12</span></div>
-<div class="card-body"><h3>Animais da Fazenda para Colorir</h3><p>Os bichinhos da fazenda em desenhos grandes para colorir, com historinhas. Formato A4.</p>
-<div class="tags"><span class="tag-cat">Livro impresso</span><span class="tag-price">R$ 49,90</span></div>
-<a class="buy" href="https://clubedeautores.com.br/livro/animais-da-fazenda-para-colorir-3" target="_blank" rel="noopener">Comprar</a></div>
-</article>
-<article class="card">
-<div class="img-wrap"><img class="card-img" src="img/produtos/aventuras-da-biblia.webp" alt="Aventuras da Bíblia para Crianças" loading="lazy"><span class="num">13</span></div>
-<div class="card-body"><h3>Aventuras da Bíblia para Crianças</h3><p>10 histórias bíblicas ilustradas em 3D, com versículos e atividades.</p>
-<div class="tags"><span class="tag-cat">Livro impresso</span><span class="tag-price">R$ 59,90</span></div>
-<a class="buy" href="https://clubedeautores.com.br/livro/aventuras-da-biblia-para-criancas" target="_blank" rel="noopener">Comprar</a></div>
-</article>
-</div></section>
-<section class="page banner-page"><div class="banner">
-<img src="img/boneco-livros.webp" alt="Boneco 3D segurando livros e uma sacola de compras">
-<div><p class="kicker">+ Tudo num link só</p><h2>Livro, produto digital ou oferta: você escolhe</h2>
-<p>Sem procurar link perdido em conversa e sem cair em página errada. Aqui ficam só os links oficiais de venda, organizados por categoria e com o preço na frente.</p></div>
-</div></section>
-<section id="ofertas" class="page"><p class="kicker">+ Ofertas</p><h2>Achadinhos selecionados</h2><p class="sub">Produtos úteis com bom preço, reunidos na vitrine.</p><div class="grid">
-<article class="card">
-<div class="img-wrap"><img class="card-img" src="img/produtos/vitrine-shopee.webp" alt="Vitrine de Ofertas na Shopee" loading="lazy"><span class="num">14</span></div>
-<div class="card-body"><h3>Vitrine de Ofertas na Shopee</h3><p>Casa, cozinha, beleza, pet e ferramentas — só produto que vale o clique.</p>
-<div class="tags"><span class="tag-cat">Ofertas</span><span class="tag-price">preços na vitrine</span></div>
-<a class="buy" href="https://collshp.com/mylinksollofertas?view=storefront" target="_blank" rel="noopener">Ver ofertas</a></div>
-</article>
-</div></section>
+<section>
+  <div class="card tip">
+    <img src="img/boneco-livros.webp" alt="Boneco 3D do Mateus segurando livros">
+    <div>
+      <h3>Dica do Mateus</h3>
+      <p>Comece com pouco, mas comece. O segredo não é acertar o investimento perfeito: é aportar todo mês, reinvestir cada dividendo que cair e deixar o tempo trabalhar. Constância vence empolgação.</p>
+    </div>
+  </div>
+</section>
 
-<footer class="glass closing">
-  <img class="foot-avatar" src="img/boneco-hero.webp" alt="">
-  <p class="kicker">+ Links oficiais de venda</p>
-  <h2>Escolha o seu e finalize no checkout seguro</h2>
-  <p>Produtos digitais com entrega imediata e 7 dias de garantia. Livros impressos enviados para todo o Brasil.</p>
-  <a class="btn" href="#destaques">Ver destaques</a>
-  <p class="trust">Pix e cartão · Garantia de 7 dias nos digitais · Entrega imediata nos digitais</p>
+<section>
+  <p class="kicker">Conteúdo</p>
+  <h2>O que você aprende</h2>
+  <p class="sub">Quatro fundamentos, explicados em linguagem simples, para quem nunca investiu.</p>
+  <div class="card"><div class="num">01</div><h3>O que são dividendos</h3><p>De onde vem esse dinheiro, por que empresas e fundos pagam, e a diferença entre viver de renda e só ver o preço subir e descer.</p></div>
+  <div class="card"><div class="num">02</div><h3>Como escolher pagadores mensais</h3><p>Os critérios para olhar um fundo ou ação que paga todo mês — e os sinais de alerta para fugir de promessa boa demais.</p></div>
+  <div class="card"><div class="num">03</div><h3>Sua primeira carteira com pouco</h3><p>Como montar uma carteira inicial enxuta começando com valores baixos, sem precisar esperar juntar muito para sair do zero.</p></div>
+  <div class="card"><div class="num">04</div><h3>Reinvestir e acompanhar</h3><p>Como usar cada dividendo recebido para comprar mais cotas e acompanhar a evolução mês a mês, criando o efeito bola de neve.</p></div>
+</section>
+
+<section>
+  <p class="kicker">Ponto de partida</p>
+  <h2>Como começar com R$ 50</h2>
+  <p class="sub">Cinquenta reais não compram liberdade financeira. Compram o começo — e começo é o que falta para a maioria.</p>
+  <div class="card step"><div class="num">1</div><div><h3>Entenda antes de aportar</h3><p>Leia os fundamentos e saiba o que você está comprando. Quem entende não vende no primeiro susto.</p></div></div>
+  <div class="card step"><div class="num">2</div><div><h3>Faça a primeira compra pequena</h3><p>Com o valor inicial, compre suas primeiras cotas de um pagador mensal escolhido pelos critérios do livro.</p></div></div>
+  <div class="card step"><div class="num">3</div><div><h3>Repita todo mês</h3><p>Aporte de novo, reinvista os dividendos e acompanhe. É a repetição, não o valor inicial, que constrói a renda.</p></div></div>
+</section>
+
+<section>
+  <p class="kicker">Sem rodeio</p>
+  <h2>Para quem é</h2>
+  <div class="duo">
+    <div class="card">
+      <h3>Este livro é para você se</h3>
+      <ul>
+        <li>nunca investiu e quer começar do zero;</li>
+        <li>tem pouco para aportar por mês;</li>
+        <li>quer renda mensal no longo prazo, sem pressa;</li>
+        <li>prefere explicação simples, sem economês.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Não é para você se</h3>
+      <ul>
+        <li>procura enriquecimento rápido;</li>
+        <li>quer garantia de lucro — isso não existe;</li>
+        <li>não pretende aportar com constância;</li>
+        <li>já é investidor avançado.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <p class="kicker">Por dentro</p>
+  <h2>Dentro do livro</h2>
+  <p class="sub">Artes e páginas reais da obra, feitas para o iniciante enxergar o caminho.</p>
+  <div class="gallery">
+    <figure><img src="img/livro-dividendos/arte-jornada.webp" alt="Arte interna do livro: a jornada"><figcaption>A jornada, passo a passo</figcaption></figure>
+    <figure><img src="img/livro-dividendos/arte-plantinha.webp" alt="Arte interna do livro: a plantinha dos dividendos"><figcaption>Plantando os primeiros dividendos</figcaption></figure>
+    <figure><img src="img/livro-dividendos/arte-bolaneve.webp" alt="Arte interna do livro: efeito bola de neve"><figcaption>O efeito bola de neve</figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <p class="kicker">O autor</p>
+  <h2>Sobre o Mateus</h2>
+  <div class="card author">
+    <img src="img/boneco-hero.webp" alt="Boneco 3D do Mateus">
+    <div>
+      <h3>Mateus, cantor e investidor iniciante</h3>
+      <p>Ele documenta a própria jornada de dividendos mês a mês, começando com pouco, e reuniu neste livro o que aprendeu no caminho — do jeito que gostaria de ter lido no começo.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="offer">
+    <img src="img/livro-dividendos/capa-livro.webp" alt="Capa do livro Dividendos do Zero">
+    <h3>Dividendos do Zero</h3>
+    <p class="it">começando com R$ 50</p>
+    <div class="price">R$ 64,89</div>
+    <p class="micro">Livro impresso · enviado pelo Clube de Autores · Pix e cartão</p>
+    <a class="btn" href="https://clubedeautores.com.br/livro/dividendos-do-zero-comecando-com-r" target="_blank" rel="noopener">Quero meu exemplar</a>
+  </div>
+</section>
+
+<section class="faq">
+  <p class="kicker">Dúvidas</p>
+  <h2>Perguntas frequentes</h2>
+  <div class="card"><h3>É livro físico ou digital?</h3><p>Físico. É um livro impresso, produzido e enviado pelo Clube de Autores para a sua casa.</p></div>
+  <div class="card"><h3>Serve para quem nunca investiu?</h3><p>Serve. O livro foi escrito para iniciantes, em linguagem simples, começando do zero absoluto.</p></div>
+  <div class="card"><h3>Como recebo?</h3><p>Você compra no Clube de Autores, paga com Pix ou cartão, e o livro é impresso e enviado pelos Correios para o endereço informado.</p></div>
+  <div class="card"><h3>O livro promete lucro?</h3><p>Não. É um livro de educação financeira. Investimento tem risco, dividendos variam e nenhum retorno é garantido. Quem promete lucro certo está vendendo ilusão.</p></div>
+</section>
+
+<footer>
+  <div class="brand">Mateus Vocal</div>
+  <div class="rule"></div>
+  <p>Dividendos do Zero — começando com R$ 50<br>Conteúdo educacional. Investimento envolve risco.</p>
 </footer>
 
 </div>
+
+<div class="sticky">
+  <div class="in">
+    <div class="p">R$ 64,89<small>livro impresso</small></div>
+    <a href="https://clubedeautores.com.br/livro/dividendos-do-zero-comecando-com-r" target="_blank" rel="noopener">Comprar</a>
+  </div>
+</div>
+
 </body>
 </html>
