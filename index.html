@@ -19,7 +19,7 @@ h1{font-size:42px;line-height:1.05;text-transform:uppercase;letter-spacing:.02em
 .subtitle{font-style:italic;font-size:21px;color:#8a6a38;text-align:center;margin:0 0 14px}
 .lead{text-align:center;color:var(--muted);font-size:16px;line-height:1.6;margin:0 auto 22px;max-width:400px}
 .hero{text-align:center;padding-top:18px}
-.hero-duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:stretch;margin:6px 0 20px}
+.hero-duo{display:flex;justify-content:center;margin:6px 0 20px}.hero-duo figure{width:min(240px,68vw)}
 .hero-duo figure{margin:0}
 .hero-duo img{width:100%;display:block;border-radius:14px;border:1px solid var(--gold2);box-shadow:0 16px 34px #14342a26}
 .hero-boneco{aspect-ratio:2/3;height:100%;object-fit:cover;object-position:50% 88%}
@@ -35,7 +35,7 @@ h2{font-size:27px;text-transform:uppercase;letter-spacing:.03em;color:var(--gree
 .sub{text-align:center;font-style:italic;color:var(--muted);margin:0 auto 20px;max-width:390px;line-height:1.55;font-size:15px}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 10px 26px #14342a14;margin-bottom:14px}
 .tip{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:center;background:var(--green);color:#f3ead3;border-color:var(--gold)}
-.tip img{width:96px;height:120px;object-fit:cover;object-position:50% 88%;border-radius:12px;border:1px solid var(--gold2);display:block}
+.tip img{width:96px;height:120px;object-fit:cover;object-position:50% 30%;filter:grayscale(1);border-radius:12px;border:1px solid var(--gold2);display:block}
 .tip h3{margin:0 0 6px;font-size:18px;text-transform:uppercase;letter-spacing:.05em;color:#e8cf9a}
 .tip p{margin:0;line-height:1.55;font-size:14.5px}
 .num{font-size:30px;color:var(--gold);font-weight:700;line-height:1;margin-bottom:8px}
@@ -51,7 +51,7 @@ h2{font-size:27px;text-transform:uppercase;letter-spacing:.03em;color:var(--gree
 .gallery img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center;display:block;border-radius:12px;border:1px solid var(--gold2);box-shadow:0 10px 22px #14342a1f}
 .gallery figcaption{text-align:center;font-style:italic;color:var(--muted);font-size:12.5px;margin-top:7px;line-height:1.35}
 .author{display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:center}
-.author img{width:110px;height:138px;object-fit:cover;object-position:50% 88%;border-radius:14px;border:1px solid var(--gold2);display:block}
+.author img{width:110px;height:138px;object-fit:cover;object-position:50% 30%;filter:grayscale(1);border-radius:14px;border:1px solid var(--gold2);display:block}
 .offer{text-align:center;background:var(--paper);border:1px solid var(--gold);border-radius:20px;padding:26px 20px;box-shadow:0 18px 38px #14342a1f}
 .offer img{width:190px;max-width:70%;aspect-ratio:2/3;object-fit:cover;border-radius:12px;border:1px solid var(--gold2);box-shadow:0 16px 32px #14342a2b;display:block;margin:0 auto 16px}
 .offer h3{font-size:24px;text-transform:uppercase;color:var(--green);margin:0 0 2px}
@@ -64,6 +64,20 @@ footer .brand{font-size:12px}
 .sticky .p{font-size:20px;font-weight:700;color:var(--green);white-space:nowrap}
 .sticky .p small{display:block;font-size:11px;color:var(--muted);font-weight:400;font-style:italic}
 .sticky a{flex:1;text-align:center;background:var(--green);color:#f7ecd2;border:1px solid var(--gold);border-radius:999px;padding:13px 10px;font-size:15px;letter-spacing:.06em;text-transform:uppercase}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.mini{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 11px;box-shadow:0 8px 20px #14342a14;text-align:center}
+.mini .num{font-size:22px;margin-bottom:6px}
+.mini h3{font-size:13.5px;line-height:1.3;color:var(--green);margin:0 0 6px}
+.mini p{font-size:12px;line-height:1.45;color:var(--muted);margin:0}
+.mini ul{margin:0;padding:0;list-style:none;color:var(--muted);font-size:12px;line-height:1.5}
+.sub.curta{margin-bottom:14px}
+
+/* Foto do Mateus no fundo: preto e branco com desfoque */
+body::before{content:"";position:fixed;inset:0;z-index:0;background:url("img/mateus-autor.jpg") center 25%/cover no-repeat;filter:grayscale(1) blur(12px);opacity:.16;transform:scale(1.08);pointer-events:none}
+.wrap{position:relative;z-index:1}
+
+/* Dica do Mateus: textos em branco */
+.tip,.tip h3,.tip p{color:#ffffff}
 </style>
 </head>
 <body>
@@ -80,7 +94,6 @@ footer .brand{font-size:12px}
   <p class="subtitle">começando com R$ 50</p>
   <p class="lead">Um guia direto para entender dividendos e dar o primeiro passo com pouco dinheiro — sem promessa de dinheiro fácil, sem atalho milagroso.</p>
   <div class="hero-duo">
-    <figure><img class="hero-boneco" src="img/boneco-hero.webp" alt="Boneco 3D do Mateus apresentando o livro"></figure>
     <figure><img class="hero-capa" src="img/livro-dividendos/capa-livro.webp" alt="Capa do livro Dividendos do Zero"></figure>
   </div>
   <div class="price">R$ 64,89<small>livro impresso · Clube de Autores</small></div>
@@ -90,7 +103,7 @@ footer .brand{font-size:12px}
 
 <section>
   <div class="card tip">
-    <img src="img/boneco-livros.webp" alt="Boneco 3D do Mateus segurando livros">
+    <img src="img/mateus-autor.jpg" alt="Mateus, autor do livro">
     <div>
       <h3>Dica do Mateus</h3>
       <p>Comece com pouco, mas comece. O segredo não é acertar o investimento perfeito: é aportar todo mês, reinvestir cada dividendo que cair e deixar o tempo trabalhar. Constância vence empolgação.</p>
@@ -101,44 +114,33 @@ footer .brand{font-size:12px}
 <section>
   <p class="kicker">Conteúdo</p>
   <h2>O que você aprende</h2>
-  <p class="sub">Quatro fundamentos, explicados em linguagem simples, para quem nunca investiu.</p>
-  <div class="card"><div class="num">01</div><h3>O que são dividendos</h3><p>De onde vem esse dinheiro, por que empresas e fundos pagam, e a diferença entre viver de renda e só ver o preço subir e descer.</p></div>
-  <div class="card"><div class="num">02</div><h3>Como escolher pagadores mensais</h3><p>Os critérios para olhar um fundo ou ação que paga todo mês — e os sinais de alerta para fugir de promessa boa demais.</p></div>
-  <div class="card"><div class="num">03</div><h3>Sua primeira carteira com pouco</h3><p>Como montar uma carteira inicial enxuta começando com valores baixos, sem precisar esperar juntar muito para sair do zero.</p></div>
-  <div class="card"><div class="num">04</div><h3>Reinvestir e acompanhar</h3><p>Como usar cada dividendo recebido para comprar mais cotas e acompanhar a evolução mês a mês, criando o efeito bola de neve.</p></div>
+  <p class="sub curta">O essencial, sem economês.</p>
+  <div class="grid3">
+    <div class="mini"><div class="num">01</div><h3>O que são dividendos</h3><p>De onde vem a renda mensal.</p></div>
+    <div class="mini"><div class="num">02</div><h3>Escolher pagadores</h3><p>Critérios simples e sinais de alerta.</p></div>
+    <div class="mini"><div class="num">03</div><h3>Reinvestir sempre</h3><p>Montar a carteira e criar a bola de neve.</p></div>
+  </div>
 </section>
 
 <section>
   <p class="kicker">Ponto de partida</p>
   <h2>Como começar com R$ 50</h2>
-  <p class="sub">Cinquenta reais não compram liberdade financeira. Compram o começo — e começo é o que falta para a maioria.</p>
-  <div class="card step"><div class="num">1</div><div><h3>Entenda antes de aportar</h3><p>Leia os fundamentos e saiba o que você está comprando. Quem entende não vende no primeiro susto.</p></div></div>
-  <div class="card step"><div class="num">2</div><div><h3>Faça a primeira compra pequena</h3><p>Com o valor inicial, compre suas primeiras cotas de um pagador mensal escolhido pelos critérios do livro.</p></div></div>
-  <div class="card step"><div class="num">3</div><div><h3>Repita todo mês</h3><p>Aporte de novo, reinvista os dividendos e acompanhe. É a repetição, não o valor inicial, que constrói a renda.</p></div></div>
+  <p class="sub curta">Pouco dinheiro compra o começo.</p>
+  <div class="grid3">
+    <div class="mini"><div class="num">1</div><h3>Entenda</h3><p>Saiba o que vai comprar.</p></div>
+    <div class="mini"><div class="num">2</div><h3>Compre pouco</h3><p>Primeiras cotas com R$ 50.</p></div>
+    <div class="mini"><div class="num">3</div><h3>Repita</h3><p>Aporte e reinvista todo mês.</p></div>
+  </div>
 </section>
 
 <section>
   <p class="kicker">Sem rodeio</p>
   <h2>Para quem é</h2>
-  <div class="duo">
-    <div class="card">
-      <h3>Este livro é para você se</h3>
-      <ul>
-        <li>nunca investiu e quer começar do zero;</li>
-        <li>tem pouco para aportar por mês;</li>
-        <li>quer renda mensal no longo prazo, sem pressa;</li>
-        <li>prefere explicação simples, sem economês.</li>
-      </ul>
-    </div>
-    <div class="card">
-      <h3>Não é para você se</h3>
-      <ul>
-        <li>procura enriquecimento rápido;</li>
-        <li>quer garantia de lucro — isso não existe;</li>
-        <li>não pretende aportar com constância;</li>
-        <li>já é investidor avançado.</li>
-      </ul>
-    </div>
+  <p class="sub curta">Direto ao ponto.</p>
+  <div class="grid3">
+    <div class="mini"><h3>É para você</h3><ul><li>Iniciante</li><li>Pouco por mês</li><li>Sem pressa</li></ul></div>
+    <div class="mini"><h3>Não é para você</h3><ul><li>Lucro rápido</li><li>Garantia de ganho</li><li>Sem constância</li></ul></div>
+    <div class="mini"><h3>Você só precisa</h3><ul><li>Celular</li><li>Conta em corretora</li><li>R$ 50 para começar</li></ul></div>
   </div>
 </section>
 
@@ -147,9 +149,9 @@ footer .brand{font-size:12px}
   <h2>Dentro do livro</h2>
   <p class="sub">Artes e páginas reais da obra, feitas para o iniciante enxergar o caminho.</p>
   <div class="gallery">
-    <figure><img src="img/livro-dividendos/arte-jornada.webp" alt="Arte interna do livro: a jornada"><figcaption>A jornada, passo a passo</figcaption></figure>
-    <figure><img src="img/livro-dividendos/arte-plantinha.webp" alt="Arte interna do livro: a plantinha dos dividendos"><figcaption>Plantando os primeiros dividendos</figcaption></figure>
-    <figure><img src="img/livro-dividendos/arte-bolaneve.webp" alt="Arte interna do livro: efeito bola de neve"><figcaption>O efeito bola de neve</figcaption></figure>
+    <figure><img src="img/livro-dividendos/capa-livro.webp" alt="Capa do livro Dividendos do Zero"><figcaption>A capa do livro</figcaption></figure>
+    <figure><img src="img/livro-dividendos/pagina-metas.jpg" alt="Página do livro sobre metas de patrimônio"><figcaption>Metas com números reais</figcaption></figure>
+    <figure><img src="img/mateus-autor.jpg" alt="Mateus, autor do livro"><figcaption>Quem escreveu</figcaption></figure>
   </div>
 </section>
 
@@ -157,7 +159,7 @@ footer .brand{font-size:12px}
   <p class="kicker">O autor</p>
   <h2>Sobre o Mateus</h2>
   <div class="card author">
-    <img src="img/boneco-hero.webp" alt="Boneco 3D do Mateus">
+    <img src="img/mateus-autor.jpg" alt="Mateus, cantor e investidor iniciante">
     <div>
       <h3>Mateus, cantor e investidor iniciante</h3>
       <p>Ele documenta a própria jornada de dividendos mês a mês, começando com pouco, e reuniu neste livro o que aprendeu no caminho — do jeito que gostaria de ter lido no começo.</p>
@@ -179,10 +181,12 @@ footer .brand{font-size:12px}
 <section class="faq">
   <p class="kicker">Dúvidas</p>
   <h2>Perguntas frequentes</h2>
-  <div class="card"><h3>É livro físico ou digital?</h3><p>Físico. É um livro impresso, produzido e enviado pelo Clube de Autores para a sua casa.</p></div>
-  <div class="card"><h3>Serve para quem nunca investiu?</h3><p>Serve. O livro foi escrito para iniciantes, em linguagem simples, começando do zero absoluto.</p></div>
-  <div class="card"><h3>Como recebo?</h3><p>Você compra no Clube de Autores, paga com Pix ou cartão, e o livro é impresso e enviado pelos Correios para o endereço informado.</p></div>
-  <div class="card"><h3>O livro promete lucro?</h3><p>Não. É um livro de educação financeira. Investimento tem risco, dividendos variam e nenhum retorno é garantido. Quem promete lucro certo está vendendo ilusão.</p></div>
+  <p class="sub curta">Respostas curtas e honestas.</p>
+  <div class="grid3">
+    <div class="mini"><h3>Físico ou digital?</h3><p>Físico. Impresso e enviado para sua casa.</p></div>
+    <div class="mini"><h3>Serve para iniciante?</h3><p>Sim. Começa do zero, em linguagem simples.</p></div>
+    <div class="mini"><h3>Promete lucro?</h3><p>Não. É educação; investimento tem risco.</p></div>
+  </div>
 </section>
 
 <footer>
